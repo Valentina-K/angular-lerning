@@ -1,1 +1,47 @@
 /* You can add global styles to this file, and also import other style files */
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: #ffffff;
+    color: #222;
+}
+
+.example {
+  border: 1px solid #ececec;
+  padding: 12px;
+  margin: 12px 0;
+  border-radius: 6px;
+  background: #fbfbfd;
+}
+
+.example h4 {
+  margin: 0 0 8px 0;
+  font-size: 14px;
+}
+
+.controls {
+  margin-top: 8px;
+}
+
+button {
+  padding: 6px 10px;
+  margin-right: 8px;
+}
+
+.example table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 8px;
+  font-size: 13px;
+  table-layout: auto;
+}
+
+.example table th,
+.example table td {
+  padding: 8px 10px;
+  border: 1px solid #e9e9ea;
+  text-align: left;
+  vertical-align: middle;
+  color: #222;
+}
+
