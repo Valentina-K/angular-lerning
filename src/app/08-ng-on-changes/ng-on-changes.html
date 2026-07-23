@@ -1,0 +1,11 @@
+<div class="example">
+  <h3>ngOnChanges</h3>
+  <label>Input</label>
+  <!--
+  two-way data binding
+  [(ngModel)] - директива з модуля FormsModule, яка одночасно
+  зчитує значення з поля вводу у змінну компонента (value) та оновлює поле вводу, якщо ця змінна змінюється в коді.
+  -->
+  <input type="text" [(ngModel)]="value" />
+  <app-mycomponent [text]="value"></app-mycomponent>
+</div>

@@ -1,0 +1,14 @@
+<app-product-old name="Product A" (selected)="showSelectedProduct($event)"></app-product-old>
+<app-product-old name="Product B" (selected)="showSelectedProduct($event)"></app-product-old>
+<app-product-old name="Product C" (selected)="showSelectedProduct($event)"></app-product-old>
+<app-product-old name="Product D" (selected)="showSelectedProduct($event)"></app-product-old>
+<app-product-old name="Product E" (selected)="showSelectedProduct($event)"></app-product-old>
+
+<!-- варіант реалізації для уникнення дублювання showSelectedProduct -->
+@for(product of ['Product A1', 'Product B1', 'Product C1']; track product) {
+  <app-product-old [name]="product" (selected)="showSelectedProduct($event)"></app-product-old>
+}
+
+<div>
+  Selected Product - {{selectedProduct()}}
+</div>

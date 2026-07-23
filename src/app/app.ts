@@ -1,6 +1,5 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet, RouterLinkWithHref } from '@angular/router';
-import { Interpolation } from "./01-interpolation/interpolation";
 
 
 @Component({

@@ -1,0 +1,6 @@
+<!-- не вказано значення для firstNamr та textColor так як вони не є обов'язковими -->
+<app-user lastName="Doe" email="j.doe@itvdn.com"></app-user>
+<!-- вказані усі значення для input через звичайні літерали -->
+<app-user firstName="John" lastName="Doe" email="j.doe@itvdn.com" textColor="green"></app-user>
+<!-- вказані усі значення для input через прив'язку даних -->
+<app-user [firstName]="user().fname" [lastName]="user().lname" [email]="user().email" [textColor]="color()"></app-user>

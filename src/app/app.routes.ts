@@ -1,27 +1,20 @@
 import { Routes } from '@angular/router';
-
-import { Interpolation } from './01-interpolation/interpolation';
-import { PropertyBinding } from './02-property-binding/property-binding';
-import { EventBinding } from "./03-event-binding/event-binding";
-import { LocalVariable } from "./04-local-variable/local-variable";
-import { ControlFlowIf } from "./05-control-flow-if/control-flow-if";
-import { ControlFlowFor } from "./06-control-flow-for/control-flow-for";
-import { ControlFlowSwitch } from "./07-control-flow-switch/control-flow-switch";
-import { TemplateVariable } from "./08-template-variable/template-variable";
-import { StructuralDirectives } from "./09-structural-directives/structural-directives";
-import { TemplateDirectives } from "./10-template-directives/template-directives";
-import { MyComponent } from './my-component/my-component';
+import { InlineTemplate } from './01-inline-template/inline-template';
+import { TodoApp } from './02-todo-app/todo-app';
+import { Selectors } from './03-selectors/selectors';
+import { Inputs } from "./04-inputs-sample/inputs";
+import { Outputs } from "./05-outputs-sample/outputs";
+import { InputOutputDecorators } from "./06-input-output-decorators/input-output-decorators";
+import { LifecycleHost } from "./07-lifecycle/lifecycle-host";
+import { NgOnChanges } from "./08-ng-on-changes/ng-on-changes";
 
 export const routes: Routes = [
-    { path: '01-interpolation', component: Interpolation },
-  { path: '02-property-binding', component: PropertyBinding },
-  { path: '03-event-binding', component: EventBinding },
-  { path: '04-local-variables', component: LocalVariable },
-  { path: '05-control-flow-if', component: ControlFlowIf },
-  { path: '06-control-flow-for', component: ControlFlowFor },
-  { path: '07-control-flow-switch', component: ControlFlowSwitch },
-  { path: '08-template-variable', component: TemplateVariable },
-  { path: '09-structural-directives', component: StructuralDirectives },
-  { path: '10-template-directives', component: TemplateDirectives},
-  {path: 'my-component', component: MyComponent}
+    { path: '01-inline-template', component: InlineTemplate },
+    { path: '02-using-components', component: TodoApp },
+    { path: '03-selectors', component: Selectors },
+    { path: '04-inputs', component: Inputs },
+    { path: '05-outputs', component: Outputs },
+    { path: '06-decorators', component: InputOutputDecorators },
+    { path: '07-lifecycle', component: LifecycleHost },
+    { path: '08-ngonchanges', component: NgOnChanges },
 ];
